@@ -15,6 +15,7 @@ This is a beginner-friendly Python command-line application that performs basic 
 - Input validation
 - Error handling
 - Menu-driven interface
+- Currency Conversion (INR, USD, EUR, GBP)
 
 ## Technologies Used
 - Python 3
